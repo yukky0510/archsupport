@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARCH SUPPORT｜建築・改修工事の書類作成サポート</title>
+<meta name="description" content="外壁塗装・防水・マンション大規模修繕の会社さま向けに、見積書・施工写真台帳・工事完了報告書・提案書の作成を代行します。施工管理経験者が対応。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14284B;--navy2:#0E1D38;--silver:#A7B0BE;--ink:#1A1F2B;--sub:#4A5568;--pale:#EEF1F5;--line:#C9D0DB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Noto Sans JP',sans-serif;color:var(--ink);line-height:1.75;background:#fff}
+a{color:var(--navy)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
+.logo svg{width:34px;height:34px}
+.word{font-family:Montserrat,sans-serif;font-size:18px;letter-spacing:.1em;display:flex;align-items:center;gap:8px;line-height:1}
+.word b{font-weight:700}.word i{font-style:normal;font-weight:300}.word span{width:2px;height:16px;background:var(--silver)}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}
+nav a{text-decoration:none;color:var(--sub);padding:8px 0}
+nav a:hover{color:var(--navy)}
+.cta{display:inline-block;background:var(--navy);color:#fff!important;text-decoration:none;padding:12px 22px;font-weight:500;font-size:15px;min-height:44px}
+.cta:hover{background:var(--navy2)}
+.hero{background:var(--navy);color:#fff;padding:88px 0 80px}
+.hero .eyebrow{font-size:13px;letter-spacing:.14em;color:#C9D0DB}
+.hero h1{font-family:'Noto Serif JP',serif;font-size:clamp(30px,5vw,48px);line-height:1.45;letter-spacing:.04em;margin:18px 0 20px}
+.hero p{max-width:620px;color:#DDE2EA;font-size:17px;margin:0 0 32px}
+.hero .cta{background:#fff;color:var(--navy)!important}
+.stripe{height:6px;background:var(--silver)}
+section{padding:80px 0}
+.pale{background:var(--pale)}
+h2{font-size:clamp(22px,3vw,28px);color:var(--navy);margin:0 0 12px;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:24px;height:2px;background:var(--navy)}
+.lead{color:var(--sub);margin:0 0 36px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.worry{background:#fff;padding:18px 20px;display:flex;gap:12px;align-items:flex-start}
+.worry svg{width:18px;height:18px;flex:none;margin-top:5px;color:var(--navy)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-weight:500}
+td.price{text-align:right;font-weight:700;white-space:nowrap}
+.tablebox{overflow-x:auto}
+.plan{background:var(--navy);color:#fff;padding:24px}
+.plan h3{margin:0 0 10px;font-size:18px}
+.plan .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #2E4570}
+.note{font-size:13px;color:var(--sub);margin-top:14px}
+.card{border-top:3px solid var(--navy);background:#fff;padding:22px 20px}
+.pale .card{background:#fff}
+.card .num{font-family:Montserrat,sans-serif;font-weight:700;color:var(--sub);font-size:13px;letter-spacing:.1em}
+.card h3{color:var(--navy);font-size:18px;margin:6px 0 8px}
+.card p{margin:0;font-size:15px}
+.doc{background:#fff;border:1px solid var(--line);padding:20px}
+.doc h3{color:var(--navy);font-size:17px;margin:0 0 6px}
+.doc p{margin:0;font-size:14px;color:var(--sub)}
+.steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.step{position:relative;padding-top:52px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:38px;height:38px;border-radius:19px;background:var(--navy);color:#fff;font-family:Montserrat,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step h3{color:var(--navy);font-size:17px;margin:0 0 4px}
+.step p{margin:0;font-size:14px}
+.about{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.profile th{width:110px;color:var(--sub);font-weight:500;background:none}
+.contact{background:var(--navy);color:#fff;text-align:center}
+.contact h2{color:#fff;justify-content:center}
+.contact h2::before{background:#fff}
+.contact p{color:#DDE2EA}
+.mail{font-family:Montserrat,sans-serif;font-size:clamp(18px,3vw,24px);letter-spacing:.02em;margin:18px 0 8px;word-break:break-all}
+.contact .cta{background:#fff;color:var(--navy)!important;margin-top:16px}
+footer{padding:28px 0;font-size:13px;color:var(--sub);text-align:center}
+@media (max-width:640px){nav{display:none}section{padding:60px 0}.hero{padding:64px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top" aria-label="ARCH SUPPORT トップへ"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 58 V30 A20 20 0 0 1 52 30 V58" fill="none" stroke="currentColor" stroke-width="6"/><polygon points="25.5,3 38.5,3 35.5,16 28.5,16" fill="#A7B0BE"/><line x1="4" y1="60" x2="60" y2="60" stroke="#A7B0BE" stroke-width="2.5"/></svg><span class="word"><b>ARCH</b><span></span><i>SUPPORT</i></span></a>
+<nav aria-label="メニュー"><a href="#service">サービスと料金</a><a href="#strength">強み</a><a href="#flow">ご依頼の流れ</a><a href="#about">事業者概要</a><a href="#contact">お問い合わせ</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">外壁塗装・防水・マンション大規模修繕の会社さまへ</div>
+<h1>現場は、本業に集中。<br>書類は、私たちに。</h1>
+<p>見積書・施工写真台帳・工事完了報告書・工事提案書の作成を代行します。施工管理の経験者が、工事の中身を理解したうえで書類にまとめます。</p>
+<a class="cta" href="#contact">まずは1件、相談する</a>
+</div></div>
+<div class="stripe"></div>
+
+<section class="pale"><div class="wrap">
+<h2>こんなお悩みはありませんか</h2>
+<p class="lead">現場の仕事が終わってから書類に向かう。そんな毎日を変えるお手伝いをします。</p>
+<div class="grid g2">
+<div class="worry"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5 L7 13 L15 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>現場が終わってから、夜に見積書を作っている</span></div>
+<div class="worry"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5 L7 13 L15 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>写真の整理が溜まり、完了報告が遅れがち</span></div>
+<div class="worry"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5 L7 13 L15 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>管理組合向けの提案書づくりに毎回時間がかかる</span></div>
+<div class="worry"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5 L7 13 L15 5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>事務員を雇うほどではないが、手が足りない</span></div>
+</div>
+</div></section>
+
+<section id="service"><div class="wrap">
+<h2>サービスと料金</h2>
+<p class="lead">お手元の写真・メモ・数量を、そのまま提出できる書類に仕上げます。ExcelとPDFで納品します。</p>
+<div class="tablebox"><table>
+<thead><tr><th>サービス</th><th>内容</th><th>基本料金の範囲</th><th style="text-align:right">料金（税込）</th></tr></thead>
+<tbody>
+<tr><td><b>見積書の作成・整形</b></td><td>手書き・メモ・既存書式から見やすい見積書に</td><td>30行まで</td><td class="price">5,000円〜</td></tr>
+<tr><td><b>施工写真台帳の作成</b></td><td>写真の仕分け・工程順の整理・説明文の記入</td><td>写真60枚まで</td><td class="price">8,000円〜</td></tr>
+<tr><td><b>工事完了報告書の作成</b></td><td>施工前後の比較・使用材料・工事経過のまとめ</td><td>A4 8ページまで</td><td class="price">10,000円〜</td></tr>
+<tr><td><b>大規模修繕の提案書作成</b></td><td>管理組合・理事会向けの工事提案書</td><td>A4 12ページまで</td><td class="price">15,000円〜</td></tr>
+</tbody></table></div>
+<div class="grid g2" style="margin-top:24px">
+<div class="plan"><h3>月額プラン</h3>
+<div class="row"><span>スタンダード（月14ポイント）</span><b>55,000円／月</b></div>
+<div class="row"><span>ライト（月8ポイント）</span><b>33,000円／月</b></div>
+<p style="margin:12px 0 0;font-size:14px;color:#DDE2EA">ポイントの範囲で、書類の種類を自由に組み合わせられます（見積書1pt・写真台帳2pt・完了報告書2pt・提案書3pt）。</p></div>
+<div class="doc"><h3>お見積り無料・修正2回まで無料</h3><p>基本料金の範囲を超える分量は、事前にお見積りします。納期は資料が揃ってから2〜5営業日です。官公署に提出する書類（建設業許可・補助金など）の作成はお受けしていません。</p></div>
+</div>
+</div></section>
+
+<section id="strength" class="pale"><div class="wrap">
+<h2>ARCH SUPPORTの強み</h2>
+<p class="lead">工事を知っているから、説明の手間がかかりません。</p>
+<div class="grid g3">
+<div class="card"><div class="num">01</div><h3>現場を知る人が作る</h3><p>施工管理5年の経験。工程・材料・用語を理解したうえで書類にまとめます。</p></div>
+<div class="card"><div class="num">02</div><h3>改修工事に特化</h3><p>外壁塗装・防水・大規模修繕に絞り、業界の書式と流れに合った書類に仕上げます。</p></div>
+<div class="card"><div class="num">03</div><h3>品質を数字で示す</h3><p>完了報告書では材料の使用量が規定量を満たすかを自動で判定。写真台帳には撮影チェックリストを付けます。</p></div>
+</div>
+<h3 style="color:var(--navy);margin:48px 0 16px;font-size:20px">作成できる書類</h3>
+<div class="grid g4">
+<div class="doc"><h3>見積書</h3><p>工事項目・数量・単価を整理。金額は自動計算で修正も簡単。</p></div>
+<div class="doc"><h3>施工写真台帳</h3><p>工程順に写真と説明を整理。撮り忘れを防ぐチェックリスト付き。</p></div>
+<div class="doc"><h3>工事完了報告書</h3><p>工事経過・使用材料・施工前後の写真・保証とアフター点検まで。</p></div>
+<div class="doc"><h3>工事提案書</h3><p>工事概要・施工方法・工程・居住者対応まで、理事会で伝わる構成に。</p></div>
+</div>
+<p class="note">サンプル資料をお送りできます。お問い合わせの際にお申し付けください。</p>
+</div></section>
+
+<section id="flow"><div class="wrap">
+<h2>ご依頼の流れ</h2>
+<p class="lead">やり取りはメールで完結します。全国からご依頼いただけます。</p>
+<div class="steps">
+<div class="step"><h3>お問い合わせ</h3><p>書類の種類と希望の納期をメールでお知らせください。</p></div>
+<div class="step"><h3>資料のご送付</h3><p>写真・数量メモ・手書きの下書きなど、今ある形のままで大丈夫です。</p></div>
+<div class="step"><h3>作成・ご確認</h3><p>作成した書類をお送りします。修正のご要望にも対応します。</p></div>
+<div class="step"><h3>納品</h3><p>ExcelとPDFで納品。そのまま提出にお使いいただけます。</p></div>
+</div>
+</div></section>
+
+<section id="about" class="pale"><div class="wrap about">
+<div>
+<h2>ごあいさつ</h2>
+<p>建設会社で施工管理を5年経験しました。日中は現場、夜は書類という働き方を当たり前のように見てきました。工事を知る人間が書類を引き受ければ、現場の皆さまが本業に集中できる。その思いでARCH SUPPORTを始めました。</p>
+<p style="text-align:right;color:var(--sub)">ARCH SUPPORT 代表　戸井 優来</p>
+</div>
+<div>
+<h2>事業者概要</h2>
+<table class="profile">
+<tr><th>屋号</th><td>ARCH SUPPORT</td></tr>
+<tr><th>代表</th><td>戸井 優来</td></tr>
+<tr><th>所在地</th><td>埼玉県川越市</td></tr>
+<tr><th>開業</th><td>2026年11月</td></tr>
+<tr><th>事業内容</th><td>建築・改修工事に関する書類作成の代行</td></tr>
+<tr><th>対応エリア</th><td>全国（メール・オンライン）</td></tr>
+<tr><th>メール</th><td>archsupport.office@gmail.com</td></tr>
+<tr><th>LINE</th><td><a href="https://lin.ee/u2gGicK">lin.ee/u2gGicK</a></td></tr>
+</table>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>お問い合わせ</h2>
+<p>お見積り・ご相談は無料です。書類の種類と希望の納期をお知らせください。</p>
+<div class="mail">archsupport.office@gmail.com</div>
+<p style="font-size:14px">返信：受信の翌営業日までにご連絡します</p>
+<a class="cta" href="mailto:archsupport.office@gmail.com?subject=%E6%9B%B8%E9%A1%9E%E4%BD%9C%E6%88%90%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">メールで相談する</a>
+<a class="cta" href="https://lin.ee/u2gGicK" style="margin-left:8px">LINEで相談する</a>
+<svg viewBox="-2 -2 29 29" role="img" aria-label="LINE友だち追加のQRコード" style="width:140px;height:140px;display:block;margin:28px auto 8px;background:#fff"><rect x="-2" y="-2" width="29" height="29" fill="#fff"/><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM11 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM24 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM11 10h1v1h-1zM14 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM20 11h1v1h-1zM23 11h1v1h-1zM2 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM21 13h1v1h-1zM24 13h1v1h-1zM0 14h1v1h-1zM3 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM17 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM1 15h1v1h-1zM4 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM12 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM20 22h1v1h-1zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1z" fill="#14284B"/></svg><p style="font-size:13px">LINE：lin.ee/u2gGicK（QRコードから友だち追加）</p>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 ARCH SUPPORT</div></footer>
+</body>
+</html>
