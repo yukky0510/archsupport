@@ -219,7 +219,9 @@ section{padding:130px 0}
 .form button{border:0;background:var(--navy);color:#fff;font:inherit;font-size:14px;letter-spacing:.1em;padding:17px 44px;cursor:pointer;transition:background .3s}
 .form button:hover{background:var(--navy-mid)}
 .form button:disabled{opacity:.6;cursor:wait}
-.form .msg-out{font-size:14px;margin:0}
+.contact .form .note{color:var(--sub)}
+.contact .form .msg-out{font-size:14px;margin:0;color:var(--ink);font-weight:500}
+.contact .form .msg-out a{color:var(--navy)}
 .form .hp{position:absolute;left:-9999px}
 @media (max-width:640px){.form{padding:32px 22px}.fg{grid-template-columns:1fr}.form button{width:100%}}
 /* ---------- footer ---------- */
@@ -556,7 +558,8 @@ section{padding:130px 0}
   if(f&&window.fetch){f.addEventListener('submit',function(ev){ev.preventDefault();var b=f.querySelector('button');b.disabled=true;out.textContent='送信しています…';
     fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
     .then(function(r){return r.json()}).then(function(d){if(String(d.success)==='true'){f.reset();out.textContent='送信しました。翌営業日までにご返信します。'}else{throw 0}})
-    .catch(function(){out.textContent='送信できませんでした。お手数ですが archsupport.office@gmail.com へ直接ご連絡ください。'})
+    .catch(function(){var fd=new FormData(f),body='会社名：'+(fd.get('会社名')||'')+'\nお名前：'+(fd.get('お名前')||'')+'\n電話番号：'+(fd.get('電話番号')||'')+'\nご相談の書類：'+(fd.get('ご相談の書類')||'')+'\n\n'+(fd.get('ご相談内容')||'');
+      out.innerHTML='送信できませんでした。お手数ですが <a href="mailto:archsupport.office@gmail.com?subject='+encodeURIComponent('ホームページからのお問い合わせ')+'&body='+encodeURIComponent(body)+'">こちらからメールで送信</a> してください（入力内容が引き継がれます）。'})
     .finally(function(){b.disabled=false})})}
   var els=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
