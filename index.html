@@ -222,6 +222,8 @@ section{padding:130px 0}
 .contact .form .note{color:var(--sub)}
 .contact .form .msg-out{font-size:14px;margin:0;color:var(--ink);font-weight:500}
 .contact .form .msg-out a{color:var(--navy)}
+.form .agree{margin:18px 0 0;font-size:12.5px;color:var(--sub);line-height:1.7}
+.form .agree a{color:var(--navy);text-decoration:underline;text-underline-offset:2px}
 .form .hp{position:absolute;left:-9999px}
 @media (max-width:640px){.form{padding:32px 22px}.fg{grid-template-columns:1fr}.form button{width:100%}}
 /* ---------- footer ---------- */
@@ -522,6 +524,7 @@ section{padding:130px 0}
         <div class="full"><label for="f-kd">ご相談の書類</label><select id="f-kd" name="doc_type"><option>見積書</option><option>施工写真台帳</option><option>工事完了報告書</option><option>大規模修繕の提案書</option><option>月額プラン</option><option>その他・まだ決まっていない</option></select></div>
         <div class="full"><label for="f-tx">ご相談内容<em>必須</em></label><textarea id="f-tx" name="message" required placeholder="例：外壁塗装の見積書を月に5件ほどお願いしたい。希望納期は〇日まで。"></textarea></div>
       </div>
+      <p class="agree">送信いただいた内容は <a href="privacy.html">プライバシーポリシー</a> に基づいて取り扱います。</p>
       <div class="send"><button type="submit">送信する</button><p class="msg-out" id="fout" role="status"></p></div>
     </form>
   </div>
@@ -541,6 +544,7 @@ section{padding:130px 0}
       <a href="#service">サービス</a><a href="#price">料金</a>
       <a href="#strength">強み</a><a href="#flow">ご依頼の流れ</a>
       <a href="#company">事業者概要</a><a href="#contact">お問い合わせ</a>
+      <a href="privacy.html">プライバシーポリシー</a>
     </nav>
     <p class="copy">© 2026 ARCH SUPPORT</p>
   </div>
