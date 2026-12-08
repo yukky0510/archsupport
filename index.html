@@ -515,12 +515,12 @@ section{padding:130px 0}
       <input type="hidden" name="from_name" value="ARCH SUPPORT ホームページ">
       <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="fg">
-        <div><label for="f-co">会社名<em>必須</em></label><input id="f-co" name="会社名" required autocomplete="organization"></div>
-        <div><label for="f-nm">お名前<em>必須</em></label><input id="f-nm" name="お名前" required autocomplete="name"></div>
+        <div><label for="f-co">会社名<em>必須</em></label><input id="f-co" name="company" required autocomplete="organization"></div>
+        <div><label for="f-nm">お名前<em>必須</em></label><input id="f-nm" name="name" required autocomplete="name"></div>
         <div><label for="f-em">メールアドレス<em>必須</em></label><input id="f-em" type="email" name="email" required autocomplete="email"></div>
-        <div><label for="f-tl">電話番号</label><input id="f-tl" type="tel" name="電話番号" autocomplete="tel"></div>
-        <div class="full"><label for="f-kd">ご相談の書類</label><select id="f-kd" name="ご相談の書類"><option>見積書</option><option>施工写真台帳</option><option>工事完了報告書</option><option>大規模修繕の提案書</option><option>月額プラン</option><option>その他・まだ決まっていない</option></select></div>
-        <div class="full"><label for="f-tx">ご相談内容<em>必須</em></label><textarea id="f-tx" name="ご相談内容" required placeholder="例：外壁塗装の見積書を月に5件ほどお願いしたい。希望納期は〇日まで。"></textarea></div>
+        <div><label for="f-tl">電話番号</label><input id="f-tl" type="tel" name="tel" autocomplete="tel"></div>
+        <div class="full"><label for="f-kd">ご相談の書類</label><select id="f-kd" name="doc_type"><option>見積書</option><option>施工写真台帳</option><option>工事完了報告書</option><option>大規模修繕の提案書</option><option>月額プラン</option><option>その他・まだ決まっていない</option></select></div>
+        <div class="full"><label for="f-tx">ご相談内容<em>必須</em></label><textarea id="f-tx" name="message" required placeholder="例：外壁塗装の見積書を月に5件ほどお願いしたい。希望納期は〇日まで。"></textarea></div>
       </div>
       <div class="send"><button type="submit">送信する</button><p class="msg-out" id="fout" role="status"></p></div>
     </form>
@@ -558,7 +558,7 @@ section{padding:130px 0}
   if(f&&window.fetch){f.addEventListener('submit',function(ev){ev.preventDefault();var b=f.querySelector('button');b.disabled=true;out.textContent='送信しています…';
     fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
     .then(function(r){return r.json()}).then(function(d){if(d&&d.success===true){f.reset();out.textContent='送信しました。翌営業日までにご返信します。'}else{throw 0}})
-    .catch(function(){var fd=new FormData(f),body='会社名：'+(fd.get('会社名')||'')+'\nお名前：'+(fd.get('お名前')||'')+'\n電話番号：'+(fd.get('電話番号')||'')+'\nご相談の書類：'+(fd.get('ご相談の書類')||'')+'\n\n'+(fd.get('ご相談内容')||'');
+    .catch(function(){var fd=new FormData(f),body='会社名：'+(fd.get('company')||'')+'\nお名前：'+(fd.get('name')||'')+'\nメールアドレス：'+(fd.get('email')||'')+'\n電話番号：'+(fd.get('tel')||'')+'\nご相談の書類：'+(fd.get('doc_type')||'')+'\n\n'+(fd.get('message')||'');
       out.innerHTML='送信できませんでした。お手数ですが <a href="mailto:archsupport.office@gmail.com?subject='+encodeURIComponent('ホームページからのお問い合わせ')+'&body='+encodeURIComponent(body)+'">こちらからメールで送信</a> してください（入力内容が引き継がれます）。'})
     .finally(function(){b.disabled=false})})}
   var els=document.querySelectorAll('.rv');
