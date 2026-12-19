@@ -295,6 +295,15 @@ section{padding:130px 0}
   .ft .wrap{grid-template-columns:1fr}
   .btn{width:100%;justify-content:space-between}
 }
+/* ---------- samples (2026-12) ---------- */
+.smp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.smp figure{margin:0;background:#fff;border:1px solid var(--line)}
+.smp .doc{display:block;width:100%;height:auto;background:#fff;border-bottom:1px solid var(--line)}
+.smp figcaption{padding:20px 22px 24px}
+.smp h3{font-family:var(--mincho);font-weight:500;font-size:18px;letter-spacing:.06em;margin:0 0 8px}
+.smp p{margin:0;font-size:14px;color:var(--sub)}
+.smp-note{margin:20px 0 0;font-size:12.5px;color:var(--sub);text-align:right}
+@media (max-width:980px){.smp{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
 /* ---------- trial / faq / cta (2026-12) ---------- */
 .trial{background:var(--navy);color:#fff;padding:64px 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
 .trial .tag{font-family:var(--en);font-size:12px;letter-spacing:.3em;color:var(--accent)}
@@ -340,6 +349,7 @@ section{padding:130px 0}
     </a>
     <nav class="nav" id="nav" aria-label="メインメニュー">
       <a href="#service">サービス</a>
+      <a href="#sample">見本</a>
       <a href="#price">料金</a>
       <a href="#strength">強み</a>
       <a href="#flow">ご依頼の流れ</a>
@@ -432,6 +442,57 @@ section{padding:130px 0}
     <div class="cta-row rv">
       <a class="btn btn-n" href="#contact">まずは1件、相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
       <a class="btn btn-l" href="https://lin.ee/u2gGicK">LINEで相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE -->
+<section id="sample">
+  <div class="wrap">
+    <div class="sh rv">
+      <p class="en"><small>SAMPLE</small>Sample</p>
+      <div><h2>仕上がりの見本</h2><p>架空の工事で作った書類の見本です。実際の書類も、この見やすさで仕上げます。</p></div>
+    </div>
+    <div class="smp">
+      <figure class="rv"><svg class="doc" viewBox="0 0 300 360" role="img" aria-label="見積書の見本" font-family="Noto Sans JP,sans-serif">
+<rect width="300" height="360" fill="#fff"/><rect x="0" y="0" width="300" height="6" fill="#14284B"/>
+<text x="150" y="34" font-size="15" text-anchor="middle" fill="#14284B" font-weight="700" letter-spacing="6">御見積書</text>
+<text x="22" y="62" font-size="9.5" fill="#16202F">〇〇様邸 外壁塗装工事</text><line x1="22" y1="67" x2="150" y2="67" stroke="#16202F"/>
+<text x="278" y="62" font-size="8" fill="#55627A" text-anchor="end">見積番号 No.0001</text>
+<rect x="18" y="80" width="264" height="30" fill="#F3F5F8"/><text x="28" y="99" font-size="9" fill="#55627A">御見積金額（税込）</text><text x="272" y="100" font-size="14" fill="#14284B" font-weight="700" text-anchor="end">¥1,015,300</text>
+<rect x="18" y="122" width="264" height="18" fill="#14284B"/>
+<text x="22" y="134" font-size="8.5" fill="#fff">工事項目</text><text x="190" y="134" font-size="8.5" fill="#fff" text-anchor="end">数量</text><text x="228" y="134" font-size="8.5" fill="#fff" text-anchor="end">単価</text><text x="278" y="134" font-size="8.5" fill="#fff" text-anchor="end">金額</text>
+<text x="22" y="156" font-size="9" fill="#16202F">仮設足場（架払い）</text><text x="190" y="156" font-size="9" fill="#55627A" text-anchor="end">245㎡</text><text x="228" y="156" font-size="9" fill="#55627A" text-anchor="end">800</text><text x="278" y="156" font-size="9" fill="#16202F" text-anchor="end">196,000</text><line x1="18" y1="162" x2="282" y2="162" stroke="#DDE2EA"/><text x="22" y="180" font-size="9" fill="#16202F">高圧洗浄</text><text x="190" y="180" font-size="9" fill="#55627A" text-anchor="end">180㎡</text><text x="228" y="180" font-size="9" fill="#55627A" text-anchor="end">200</text><text x="278" y="180" font-size="9" fill="#16202F" text-anchor="end">36,000</text><line x1="18" y1="186" x2="282" y2="186" stroke="#DDE2EA"/><text x="22" y="204" font-size="9" fill="#16202F">下地補修・シーリング</text><text x="190" y="204" font-size="9" fill="#55627A" text-anchor="end">120m</text><text x="228" y="204" font-size="9" fill="#55627A" text-anchor="end">1,000</text><text x="278" y="204" font-size="9" fill="#16202F" text-anchor="end">120,000</text><line x1="18" y1="210" x2="282" y2="210" stroke="#DDE2EA"/><text x="22" y="228" font-size="9" fill="#16202F">下塗り（フィラー）</text><text x="190" y="228" font-size="9" fill="#55627A" text-anchor="end">180㎡</text><text x="228" y="228" font-size="9" fill="#55627A" text-anchor="end">700</text><text x="278" y="228" font-size="9" fill="#16202F" text-anchor="end">126,000</text><line x1="18" y1="234" x2="282" y2="234" stroke="#DDE2EA"/><text x="22" y="252" font-size="9" fill="#16202F">中・上塗り（シリコン）</text><text x="190" y="252" font-size="9" fill="#55627A" text-anchor="end">180㎡</text><text x="228" y="252" font-size="9" fill="#55627A" text-anchor="end">2,000</text><text x="278" y="252" font-size="9" fill="#16202F" text-anchor="end">360,000</text><line x1="18" y1="258" x2="282" y2="258" stroke="#DDE2EA"/><text x="22" y="276" font-size="9" fill="#16202F">付帯部塗装（雨樋ほか）</text><text x="190" y="276" font-size="9" fill="#55627A" text-anchor="end">一式</text><text x="228" y="276" font-size="9" fill="#55627A" text-anchor="end"></text><text x="278" y="276" font-size="9" fill="#16202F" text-anchor="end">85,000</text><line x1="18" y1="282" x2="282" y2="282" stroke="#DDE2EA"/>
+<text x="228" y="316" font-size="9" fill="#55627A" text-anchor="end">小計</text><text x="278" y="316" font-size="9" text-anchor="end" fill="#16202F">923,000</text>
+<text x="228" y="332" font-size="9" fill="#55627A" text-anchor="end">消費税</text><text x="278" y="332" font-size="9" text-anchor="end" fill="#16202F">92,300</text>
+<text x="22" y="350" font-size="7.5" fill="#A7B0BE">見本</text></svg><figcaption><h3>見積書</h3><p>工種ごとの数量と単価がひと目でわかる内訳つき。金額は自動で計算されます。</p></figcaption></figure>
+      <figure class="rv"><svg class="doc" viewBox="0 0 300 360" role="img" aria-label="施工写真台帳の見本" font-family="Noto Sans JP,sans-serif">
+<rect width="300" height="360" fill="#fff"/><rect x="0" y="0" width="300" height="6" fill="#14284B"/>
+<text x="22" y="32" font-size="13" fill="#14284B" font-weight="700" letter-spacing="3">施工写真台帳</text><text x="278" y="32" font-size="8" fill="#55627A" text-anchor="end">〇〇様邸 外壁塗装工事　3/12</text>
+<line x1="18" y1="42" x2="282" y2="42" stroke="#14284B"/>
+<rect x="18" y="58" width="110" height="74" fill="#C9CED6"/><path d="M18 132h110v-14H18z" fill="#9AA3B0"/><path d="M38 70l14 22 -6 10 12 18" stroke="#6B7483" stroke-width="1.6" fill="none"/><path d="M88 88l18 8" stroke="#6B7483" stroke-width="1.6"/><rect x="150" y="58" width="128" height="74" fill="#fff" stroke="#DDE2EA"/><text x="158" y="74" font-size="8" fill="#55627A">工程</text><text x="186" y="74" font-size="9" fill="#16202F" font-weight="700">施工前</text><line x1="156" y1="82" x2="272" y2="82" stroke="#DDE2EA"/><text x="158" y="98" font-size="8" fill="#55627A">部位</text><text x="186" y="98" font-size="9" fill="#16202F">北面 外壁</text><line x1="156" y1="106" x2="272" y2="106" stroke="#DDE2EA"/><text x="158" y="122" font-size="8" fill="#55627A">内容</text><text x="186" y="122" font-size="8.5" fill="#16202F">ひび割れ幅0.3mm</text>
+<rect x="18" y="152" width="110" height="74" fill="#E4E7EC"/><rect x="18" y="152" width="58" height="74" fill="#F2EFE6"/><path d="M76 152v74" stroke="#B89A5E" stroke-width="2" stroke-dasharray="4 3"/><path d="M82 212l26-38 6 4-26 38z" fill="#14284B"/><rect x="150" y="152" width="128" height="74" fill="#fff" stroke="#DDE2EA"/><text x="158" y="168" font-size="8" fill="#55627A">工程</text><text x="186" y="168" font-size="9" fill="#16202F" font-weight="700">下塗り</text><line x1="156" y1="176" x2="272" y2="176" stroke="#DDE2EA"/><text x="158" y="192" font-size="8" fill="#55627A">部位</text><text x="186" y="192" font-size="9" fill="#16202F">北面 外壁</text><line x1="156" y1="200" x2="272" y2="200" stroke="#DDE2EA"/><text x="158" y="216" font-size="8" fill="#55627A">内容</text><text x="186" y="216" font-size="8.5" fill="#16202F">微弾性フィラー</text>
+<rect x="18" y="246" width="110" height="74" fill="#DCE4EE"/><path d="M18 320h110v-14H18z" fill="#14284B" opacity=".8"/><path d="M104 258l6 6 12-12" stroke="#2E7D4F" stroke-width="2.4" fill="none"/><rect x="150" y="246" width="128" height="74" fill="#fff" stroke="#DDE2EA"/><text x="158" y="262" font-size="8" fill="#55627A">工程</text><text x="186" y="262" font-size="9" fill="#16202F" font-weight="700">完了</text><line x1="156" y1="270" x2="272" y2="270" stroke="#DDE2EA"/><text x="158" y="286" font-size="8" fill="#55627A">部位</text><text x="186" y="286" font-size="9" fill="#16202F">北面 外壁</text><line x1="156" y1="294" x2="272" y2="294" stroke="#DDE2EA"/><text x="158" y="310" font-size="8" fill="#55627A">内容</text><text x="186" y="310" font-size="8.5" fill="#16202F">上塗り2回目 完了</text>
+<text x="22" y="350" font-size="7.5" fill="#A7B0BE">見本（写真はイメージ）</text></svg><figcaption><h3>施工写真台帳</h3><p>工程ごとに写真と黒板の内容を並べ、そのまま提出できる形に整理します。</p></figcaption></figure>
+      <figure class="rv"><svg class="doc" viewBox="0 0 300 360" role="img" aria-label="工事完了報告書の見本" font-family="Noto Sans JP,sans-serif">
+<rect width="300" height="360" fill="#fff"/><rect x="0" y="0" width="300" height="6" fill="#14284B"/>
+<text x="150" y="34" font-size="14" text-anchor="middle" fill="#14284B" font-weight="700" letter-spacing="4">工事完了報告書</text>
+<text x="22" y="60" font-size="9.5" fill="#16202F">〇〇様邸 外壁塗装工事</text><text x="278" y="60" font-size="8" fill="#55627A" text-anchor="end">工期 4/1〜4/20</text>
+<line x1="18" y1="68" x2="282" y2="68" stroke="#14284B"/>
+<text x="22" y="86" font-size="8" fill="#55627A">施工前</text><text x="156" y="86" font-size="8" fill="#55627A">施工後</text>
+<rect x="18" y="92" width="126" height="74" fill="#C9CED6"/><path d="M18 166h110v-14H18z" fill="#9AA3B0"/><path d="M38 104l14 22 -6 10 12 18" stroke="#6B7483" stroke-width="1.6" fill="none"/><path d="M88 122l18 8" stroke="#6B7483" stroke-width="1.6"/><rect x="154" y="92" width="128" height="74" fill="#DCE4EE"/><path d="M154 166h110v-14H154z" fill="#14284B" opacity=".8"/><path d="M240 104l6 6 12-12" stroke="#2E7D4F" stroke-width="2.4" fill="none"/>
+<path d="M146 129h6l-3-4m3 4l-3 4" stroke="#B89A5E" stroke-width="1.4" fill="none"/>
+<text x="22" y="196" font-size="8.5" fill="#16202F">ひび割れを補修し、シリコン塗料で3回塗りしました。</text>
+<text x="22" y="212" font-size="8.5" fill="#16202F">1年後に無料点検を行います。</text>
+<text x="22" y="236" font-size="10" fill="#14284B" font-weight="700">使用材料の確認（kg/㎡）</text>
+<text x="160" y="236" font-size="7.5" fill="#55627A" text-anchor="end">規定量</text><text x="220" y="236" font-size="7.5" fill="#55627A" text-anchor="end">使用量</text><text x="260" y="236" font-size="7.5" fill="#55627A" text-anchor="middle">判定</text>
+<line x1="18" y1="243" x2="282" y2="243" stroke="#14284B"/>
+<text x="22" y="258" font-size="9" fill="#16202F">下塗り材</text><text x="160" y="258" font-size="9" fill="#55627A" text-anchor="end">0.8</text><text x="220" y="258" font-size="9" fill="#16202F" text-anchor="end">0.82</text><rect x="240" y="248" width="40" height="14" rx="7" fill="#E6F2EA"/><text x="260" y="258" font-size="8" fill="#2E7D4F" text-anchor="middle" font-weight="700">適合</text><line x1="18" y1="265" x2="282" y2="265" stroke="#DDE2EA"/><text x="22" y="280" font-size="9" fill="#16202F">中塗り材</text><text x="160" y="280" font-size="9" fill="#55627A" text-anchor="end">0.12</text><text x="220" y="280" font-size="9" fill="#16202F" text-anchor="end">0.13</text><rect x="240" y="270" width="40" height="14" rx="7" fill="#E6F2EA"/><text x="260" y="280" font-size="8" fill="#2E7D4F" text-anchor="middle" font-weight="700">適合</text><line x1="18" y1="287" x2="282" y2="287" stroke="#DDE2EA"/><text x="22" y="302" font-size="9" fill="#16202F">上塗り材</text><text x="160" y="302" font-size="9" fill="#55627A" text-anchor="end">0.12</text><text x="220" y="302" font-size="9" fill="#16202F" text-anchor="end">0.12</text><rect x="240" y="292" width="40" height="14" rx="7" fill="#E6F2EA"/><text x="260" y="302" font-size="8" fill="#2E7D4F" text-anchor="middle" font-weight="700">適合</text><line x1="18" y1="309" x2="282" y2="309" stroke="#DDE2EA"/>
+<text x="22" y="350" font-size="7.5" fill="#A7B0BE">見本（写真はイメージ）</text></svg><figcaption><h3>工事完了報告書</h3><p>施工前後の写真と、材料の使用量が規定量を満たしているかの判定をまとめます。</p></figcaption></figure>
+    </div>
+    <p class="smp-note rv">※掲載の書類はすべて見本です。社名・金額・写真は実在のものではありません。</p>
+    <div class="cta-row rv">
+      <a class="btn btn-n" href="#trial">この仕上がりで1件お試しする<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
     </div>
   </div>
 </section>
