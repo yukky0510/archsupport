@@ -295,6 +295,35 @@ section{padding:130px 0}
   .ft .wrap{grid-template-columns:1fr}
   .btn{width:100%;justify-content:space-between}
 }
+/* ---------- trial / faq / cta (2026-12) ---------- */
+.trial{background:var(--navy);color:#fff;padding:64px 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.trial .tag{font-family:var(--en);font-size:12px;letter-spacing:.3em;color:var(--accent)}
+.trial h2{font-family:var(--mincho);font-weight:500;font-size:clamp(22px,2.6vw,30px);letter-spacing:.06em;line-height:1.6;margin:14px 0 16px}
+.trial p{margin:0;color:var(--silver-lt);font-size:15px}
+.trial ul{list-style:none;margin:0 0 28px;padding:0}
+.trial li{border-bottom:1px solid rgba(255,255,255,.18);padding:12px 0;font-size:14.5px}
+.trial li b{color:var(--accent);font-weight:500;margin-right:10px}
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--line);background:#fff}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 52px 22px 24px;position:relative;font-weight:500;letter-spacing:.03em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";font-family:var(--en);color:var(--accent);margin-right:14px;font-weight:600}
+.faq summary::after{content:"+";position:absolute;right:24px;top:18px;font-size:22px;color:var(--navy);font-family:var(--en)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0;padding:0 24px 24px 52px;color:var(--sub);font-size:14.5px}
+.cta-row{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:64px}
+.btn-n{background:var(--navy);color:#fff}
+.btn-n:hover{background:var(--navy-mid)}
+.btn-l{border:1px solid var(--navy);color:var(--navy)}
+.btn-l:hover{background:var(--pale)}
+.fixed-line{display:none}
+@media (max-width:980px){.trial{grid-template-columns:1fr;padding:48px 28px;gap:28px}}
+@media (max-width:640px){
+  .fixed-line{display:flex;align-items:center;justify-content:center;position:fixed;left:14px;right:14px;bottom:14px;z-index:90;background:#06C755;color:#fff;font-weight:700;letter-spacing:.08em;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+  body{padding-bottom:84px}
+  .faq summary{padding-left:16px}.faq details p{padding-left:44px}
+}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .arch .draw{stroke-dashoffset:0}.arch .key{opacity:1}.rv{opacity:1;transform:none}
@@ -314,6 +343,7 @@ section{padding:130px 0}
       <a href="#price">料金</a>
       <a href="#strength">強み</a>
       <a href="#flow">ご依頼の流れ</a>
+      <a href="#faq">よくある質問</a>
       <a href="#company">事業者概要</a>
       <a class="cta" href="#contact">お問い合わせ</a>
     </nav>
@@ -399,6 +429,34 @@ section{padding:130px 0}
         <p>工事概要・施工方法・工程・居住者対応まで、管理組合の理事会で伝わる構成に仕上げます。</p>
         <dl><dt>A4 12ページまで／5営業日</dt><dd>15,000<small>円〜</small></dd></dl></div>
     </div>
+    <div class="cta-row rv">
+      <a class="btn btn-n" href="#contact">まずは1件、相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+      <a class="btn btn-l" href="https://lin.ee/u2gGicK">LINEで相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- TRIAL -->
+<section id="trial" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="trial rv">
+      <div>
+        <span class="tag">FREE TRIAL</span>
+        <h2>はじめての方は、<br>まず1件お試しください</h2>
+        <p>いつもの写真やメモを送っていただければ、書類を1件無料でお作りします。仕上がりを見てから、単発で頼むか月額プランにするかを決めていただけます。</p>
+      </div>
+      <div>
+        <ul>
+          <li><b>対象</b>見積書（30行まで）または施工写真台帳（60枚まで）</li>
+          <li><b>回数</b>1社さま1回かぎり</li>
+          <li><b>料金</b>0円</li>
+        </ul>
+        <div class="btns">
+          <a class="btn btn-w" href="https://lin.ee/u2gGicK">LINEでお試しを申し込む<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+          <a class="btn btn-o" href="#contact">フォームで申し込む<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -450,6 +508,10 @@ section{padding:130px 0}
       <article class="rv"><div class="num"><small>POINT</small>03</div><h3>品質を数字で示す</h3><p>完了報告書では材料の使用量が規定量を満たすかを自動で判定。写真台帳には撮影チェックリストを付けます。</p></article>
       <article class="rv"><div class="num"><small>POINT</small>04</div><h3>守秘と線引きを明確に</h3><p>お預かりした資料は納品から3か月で削除。事実と異なる記載は一切お受けしません。秘密保持は書面でお約束します。</p></article>
     </div>
+    <div class="cta-row rv">
+      <a class="btn btn-n" href="#contact">まずは1件、相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+      <a class="btn btn-l" href="https://lin.ee/u2gGicK">LINEで相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -467,6 +529,29 @@ section{padding:130px 0}
       <div class="step"><div class="dot">04</div><h3>納品</h3><p>ExcelとPDFで納品。そのまま提出にお使いいただけます。</p></div>
     </div>
     <p class="flow-note rv">お支払いは月末締め・翌月末のお振込みです（月額プランは当月払い）。</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="bg-pale">
+  <div class="wrap">
+    <div class="sh rv">
+      <p class="en"><small>FAQ</small>Q&amp;A</p>
+      <div><h2>よくある質問</h2><p>ご依頼前によくいただくご質問です。</p></div>
+    </div>
+    <div class="faq rv">
+      <details><summary>預けた写真や図面が外に出ることはありませんか？</summary><p>秘密保持は書面でお約束します。お預かりした資料は、納品から3か月で削除します。</p></details>
+      <details><summary>資料はどうやって送ればいいですか？</summary><p>メールかLINEで、写真やメモ、これまでの書類をそのままお送りください。</p></details>
+      <details><summary>自社や元請の書式に合わせてもらえますか？</summary><p>ご指定の書式があればご相談ください。月額プランでは、初月にその会社専用の書式を無料で整えます。</p></details>
+      <details><summary>公共工事の書類も頼めますか？</summary><p>現在は民間工事の書類のみお受けしています。建設業許可・補助金など官公署に出す書類もお受けしていません。</p></details>
+      <details><summary>修正はできますか？</summary><p>2回まで無料です。3回目以降は1回2,000円（税込）です。こちらの誤りの修正は無料です。</p></details>
+      <details><summary>支払い方法を教えてください。</summary><p>月末締め・翌月末のお振込みです。月額プランは当月のお支払いです。</p></details>
+      <details><summary>遠方でも頼めますか？</summary><p>全国対応です。やり取りはメール・LINE・オンラインで完結します。</p></details>
+    </div>
+    <div class="cta-row rv">
+      <a class="btn btn-n" href="#contact">まずは1件、相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+      <a class="btn btn-l" href="https://lin.ee/u2gGicK">LINEで相談する<svg viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -579,5 +664,6 @@ section{padding:130px 0}
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
+<a class="fixed-line" href="https://lin.ee/u2gGicK">LINEで相談する（無料）</a>
 </body>
 </html>
